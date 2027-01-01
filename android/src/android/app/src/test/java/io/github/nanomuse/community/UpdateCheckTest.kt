@@ -28,8 +28,8 @@ class UpdateCheckTest {
     @Test
     fun `the download index is read newest first`() {
         val index = """
-            {"repo":"nano-muse/nanoMuse","releases":[
-              {"tag":"v0.1.35","name":"Turns+","published_at":"2026-10-05T00:00:00Z","assets":[{"name":"nanoMuse-0.1.35.apk","size":1}]},
+            {"repo":"kmdnne3-lang/aminai","releases":[
+              {"tag":"v0.1.35","name":"Turns+","published_at":"2026-10-05T00:00:00Z","assets":[{"name":"AminAI-0.1.35.apk","size":1}]},
               {"tag":"v0.1.34","name":"Turns","published_at":"2026-09-28T00:00:00Z","assets":[]}
             ]}
         """.trimIndent()
@@ -58,30 +58,30 @@ class UpdateCheckTest {
     @Test
     fun `index release picks ABI-matched mirror APK and sha256 sidecar`() {
         val index = """
-            {"repo":"nano-muse/nanoMuse","releases":[
+            {"repo":"kmdnne3-lang/aminai","releases":[
               {"tag":"v1.0.12","assets":[
-                {"name":"nanoMuse-Desktop-1.0.12-mac-arm64.dmg","size":500},
-                {"name":"nanoMuse-1.0.12-arm64.apk","size":40745701},
-                {"name":"nanoMuse-1.0.12-arm64.apk.sha256","size":92}
+                {"name":"AminAI-Desktop-1.0.12-mac-arm64.dmg","size":500},
+                {"name":"AminAI-1.0.12-arm64.apk","size":40745701},
+                {"name":"AminAI-1.0.12-arm64.apk.sha256","size":92}
               ]}
             ]}
         """.trimIndent()
         val rel = UpdateCheck.parseIndexRelease(index, supportedAbis = listOf("arm64-v8a"))!!
         assertEquals("1.0.12", rel.version)
-        assertEquals("https://nanomuse.cn/dl/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.apkUrl)
-        assertEquals("https://github.com/nano-muse/nanoMuse/releases/download/v1.0.12/nanoMuse-1.0.12-arm64.apk", rel.fallbackApkUrl)
-        assertEquals("https://nanomuse.cn/dl/v1.0.12/nanoMuse-1.0.12-arm64.apk.sha256", rel.sha256Url)
+        assertEquals("https://nanomuse.cn/dl/v1.0.12/AminAI-1.0.12-arm64.apk", rel.apkUrl)
+        assertEquals("https://github.com/kmdnne3-lang/aminai/releases/download/v1.0.12/AminAI-1.0.12-arm64.apk", rel.fallbackApkUrl)
+        assertEquals("https://nanomuse.cn/dl/v1.0.12/AminAI-1.0.12-arm64.apk.sha256", rel.sha256Url)
         assertEquals(40745701L, rel.apkSize)
         assertEquals(
             "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
-            UpdateCheck.parseSha256Text("0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef  nanoMuse-1.0.12-arm64.apk\n"),
+            UpdateCheck.parseSha256Text("0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef  AminAI-1.0.12-arm64.apk\n"),
         )
         assertNull(UpdateCheck.parseSha256Text("not-a-hash"))
     }
 
     @Test
     fun publisherChecksumMustMatchThisTargetEvenOnResume() {
-        val name = "nanoMuse-1.0.12-arm64.apk"
+        val name = "AminAI-1.0.12-arm64.apk"
         val url = "https://nanomuse.cn/dl/v1.0.12/$name"
         val backup = "https://example.invalid/$name"
         val asset = UpdateCheck.ReleaseAsset("1.0.12", url, backup, "$url.sha256", 3L)

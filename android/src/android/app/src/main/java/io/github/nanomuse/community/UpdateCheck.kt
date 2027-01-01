@@ -185,7 +185,7 @@ object UpdateCheck {
 
     internal fun expectedDigest(asset: ReleaseAsset, read: (String) -> String?): String? {
         val urls = listOfNotNull(asset.apkUrl, asset.fallbackApkUrl).distinct()
-        val name = "nanoMuse-${asset.version}-arm64.apk"
+        val name = "AminAI-${asset.version}-arm64.apk"
         if (urls.isEmpty() || urls.any { it.substringAfterLast('/') != name }) return null
         val sidecars = urls.map { "$it.sha256" }
         if (asset.sha256Url == null || asset.sha256Url !in sidecars) return null
