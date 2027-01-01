@@ -178,7 +178,7 @@ fun VersionLines(modifier: Modifier = Modifier) {
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier.clickable(onClickLabel = stringResource(R.string.nm_table_copy)) {
                 context.getSystemService(ClipboardManager::class.java)
-                    ?.setPrimaryClip(ClipData.newPlainText("nanoMuse", "$version · $channel · ${BuildConfig.NM_REVISION}" +
+                    ?.setPrimaryClip(ClipData.newPlainText("AminAI", "$version · $channel · ${BuildConfig.NM_REVISION}" +
                         (fingerprint?.let { " · SHA-256 $it" } ?: "")))
                 if (android.os.Build.VERSION.SDK_INT < 33) {
                     Toast.makeText(context, R.string.nm_sysfile_copied, Toast.LENGTH_SHORT).show()

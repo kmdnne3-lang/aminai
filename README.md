@@ -1,4 +1,7 @@
 <p align="center">
+  <img src="assets/brand/aminai-logo.png" width="160" alt="AminAI">
+</p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/nano-muse/nanoMuse/main/assets/brand/nanomuse-cover.png" alt="nanoMuse: an open-source personal agent for every device you own">
 </p>
 

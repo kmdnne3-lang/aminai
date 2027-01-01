@@ -49,8 +49,8 @@ object UpdateCheck {
     /** Fallback web download page when no direct APK asset is matched or download fails. */
     const val DOWNLOAD_URL = "https://nanomuse.cn/dl/"
     const val INDEX_URL = "https://nanomuse.cn/dl/index.json"
-    const val GITHUB_LATEST_URL = "https://api.github.com/repos/nano-muse/nanoMuse/releases/latest"
-    private const val GITHUB_DOWNLOAD_BASE = "https://github.com/nano-muse/nanoMuse/releases/download"
+    const val GITHUB_LATEST_URL = "https://api.github.com/repos/kmdnne3-lang/aminai/releases/latest"
+    private const val GITHUB_DOWNLOAD_BASE = "https://github.com/kmdnne3-lang/aminai/releases/download"
 
     /** A check is repeated at most this often on its own. */
     const val FRESH_MS = 24L * 60 * 60 * 1000

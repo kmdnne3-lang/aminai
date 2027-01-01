@@ -86,7 +86,7 @@ object HubActions {
                 "file.put" -> call.result(filePut(context, call.args.optString("path"), call.args.optString("data"), call.args.optBoolean("force")))
                 "open" -> call.result(open(context, call.args.optString("url")))
                 "screen" -> call.result(screen())
-                "notify" -> call.result(notify(context, call.args.optString("text"), call.args.optString("title").ifBlank { "nanoMuse" }, call.senderName))
+                "notify" -> call.result(notify(context, call.args.optString("text"), call.args.optString("title").ifBlank { "AminAI" }, call.senderName))
                 "task" -> call.result(task(context, call))
                 "task.status" -> call.result(PersistentTaskEndpoint.get(context).status(
                     PersistentTaskEndpoint.owner(context, call), call.args.optString("turn_id"),
