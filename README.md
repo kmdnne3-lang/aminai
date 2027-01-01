@@ -1,5 +1,3 @@
-> **AminAI** — an open-source personal AI agent for every device. This project is based on [nanoMuse](https://github.com/nano-muse/nanoMuse) (GPL-3.0-or-later).
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/nano-muse/nanoMuse/main/assets/brand/nanomuse-cover.png" alt="nanoMuse: an open-source personal agent for every device you own">
 </p>
@@ -14,8 +12,12 @@
   <a href="https://github.com/nano-muse/nanoMuse/blob/main/docs/readme/README_ja.md">日本語</a> |
   <a href="https://github.com/nano-muse/nanoMuse/blob/main/docs/readme/README_ko.md">한국어</a> |
   <a href="https://github.com/nano-muse/nanoMuse/blob/main/docs/readme/README_ru.md">Русский</a> |
-  <a href="https://github.com/nano-muse/nanoMuse/blob/main/docs/readme/README_vi.md">Tiếng Việt</a>
+  <a href="https://github.com/nano-muse/nanoMuse/blob/main/docs/readme/README_vi.md">Tiếng Việt</a> |
+  <a href="README.fa.md">فارسی</a>
 </p>
+
+> **AminAI** — free, unlimited, no sign-up. Built on nanoMuse (GPL-3.0-or-later).
+> نسخه‌ی فارسی و راهنمای شروع سریع: [README.fa.md](README.fa.md)
 <p align="center">
   <a href="https://trendshift.io/repositories/286894?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-286894" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/286894/daily?language=Swift" alt="nano-muse%2FnanoMuse | Trendshift" width="250" height="55"/></a>
 </p>
